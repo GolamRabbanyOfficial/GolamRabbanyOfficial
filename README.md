@@ -1,11 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Golam%20Rabbany&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineer%20%E2%86%92%20Cloud%20Security&descAlignY=58&descSize=18" width="100%" alt="Golam Rabbany" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=%F0%9F%9F%A2+Open+to+work+%E2%80%94+available+now;Building+on+AWS+%2C+GCP+%26+Azure;Breaking+things+in+CTFs+since+2019+%F0%9F%9A%A9;Automating+cloud+security+remediation;Sharing+what+I+learn+on+YouTube+%F0%9F%8E%A5" alt="Typing SVG" />
-</p>
+<a href="https://www.linkedin.com/in/golamrabbany/"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:11998e,100:38ef7d&height=150&text=OPEN%20TO%20WORK&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Available%20to%20start%20now%20%C2%B7%20Cloud%20and%20Cybersecurity%20roles&descSize=22&descAlignY=72&descColor=ffffff&animation=fadeIn" width="100%" alt="OPEN TO WORK: available to start now for cloud and cybersecurity roles" /></a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/golamrabbany/"><img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-Available%20now%20%C2%B7%20Cloud%20%7C%20Cybersecurity-2ea44f?style=for-the-badge" alt="Open to work: available now for cloud and cybersecurity roles" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=%F0%9F%9F%A2+Open+to+work+%E2%80%94+available+now;Building+on+AWS+%2C+GCP+%26+Azure;Breaking+things+in+CTFs+since+2019+%F0%9F%9A%A9;Automating+cloud+security+remediation;Sharing+what+I+learn+on+YouTube+%F0%9F%8E%A5" alt="Typing SVG" />
 </p>
 
 <p align="center">
