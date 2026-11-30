@@ -1,7 +1,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Golam%20Rabbany&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineer%20%E2%86%92%20Cloud%20Security&descAlignY=58&descSize=18" width="100%" alt="Golam Rabbany" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=Building+on+AWS+%2C+GCP+%26+Azure;Breaking+things+in+CTFs+since+2019+%F0%9F%9A%A9;Automating+cloud+security+remediation;Sharing+what+I+learn+on+YouTube+%F0%9F%8E%A5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=640&lines=%F0%9F%9F%A2+Open+to+Cloud+Security+roles;Building+on+AWS+%2C+GCP+%26+Azure;Breaking+things+in+CTFs+since+2019+%F0%9F%9A%A9;Automating+cloud+security+remediation;Sharing+what+I+learn+on+YouTube+%F0%9F%8E%A5" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/golamrabbany/"><img src="https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-Cloud%20Security%20%7C%20Cloud%20Engineering-2ea44f?style=for-the-badge" alt="Open to work: Cloud Security and Cloud Engineering roles" /></a>
 </p>
 
 <p align="center">
@@ -26,6 +30,15 @@ I got here the long way round: I started in **cybersecurity in 2019**, founded a
     CTFs, writing        multi-cloud          securing what
     & research           delivery             I build
 ```
+
+### 💼 Open to new opportunities
+
+I'm **actively looking for my next role** in **cloud security** or **cloud engineering**.
+
+- 🎯 **Roles**: Cloud Security Engineer, Cloud Engineer, DevSecOps / Security Automation
+- ☁️ **What I bring**: hands-on multi-cloud delivery (AWS, GCP, Azure), security automation, detection engineering, and 6+ years of offensive and defensive security from CTFs
+- 📜 **Certified**: GCP Professional Cloud Architect, AWS Solutions Architect – Associate, CompTIA CySA+ and more (see below)
+- 📬 **Let's talk**: reach out on [LinkedIn](https://www.linkedin.com/in/golamrabbany/) or through the contact form on [my website](https://golamrabbany.com/)
 
 ### 🔨 What I'm building right now
 
