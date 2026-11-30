@@ -38,7 +38,7 @@ I'm **actively looking for my next role** in **cloud security** or **cloud engin
 - 🎯 **Roles**: Cloud Security Engineer, Cloud Engineer, DevSecOps / Security Automation
 - ☁️ **What I bring**: hands-on multi-cloud delivery (AWS, GCP, Azure), security automation, detection engineering, and 6+ years of offensive and defensive security from CTFs
 - 📜 **Certified**: GCP Professional Cloud Architect, AWS Solutions Architect – Associate, CompTIA CySA+ and more (see below)
-- 📬 **Let's talk**: reach out on [LinkedIn](https://www.linkedin.com/in/golamrabbany/) or through the contact form on [my website](https://golamrabbany.com/)
+- 📬 **Let's talk**: reach out on [LinkedIn](https://www.linkedin.com/in/golamrabbany/) or email me from [my website](https://golamrabbany.com/)
 
 ### 🔨 What I'm building right now
 
